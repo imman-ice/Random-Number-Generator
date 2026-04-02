@@ -1,0 +1,38 @@
+.random-container {
+  text-align: center;
+  margin-top: 80px;
+  font-family: Arial, sans-serif;
+}
+
+.random-heading {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.random-message {
+  font-size: 20px;
+  color: gray;
+  margin-bottom: 20px;
+}
+
+.random-number {
+  font-size: 70px;
+  color: #007bff;
+  margin-bottom: 20px;
+}
+
+.random-btn {
+  padding: 12px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #28a745;
+  color: white;
+  transition: 0.3s;
+}
+
+.random-btn:hover {
+  background-color: #1e7e34;
+}
